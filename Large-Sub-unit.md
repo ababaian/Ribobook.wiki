@@ -29,7 +29,6 @@ In humans the LSU is made up of 28S, 5.8S, and 5S rRNA and 34 proteins.
 * [[RPL21|rp/RPL21]]
 * [[RPL22|rp/RPL22]]
 * [[RPL23|rp/RPL23]]
-* [[RPL23|rp/RPL23]]
 * [[RPL23A|rp/RPL23A]]
 * [[RPL24|rp/RPL24]]
 * [[RPL26|rp/RPL26]]

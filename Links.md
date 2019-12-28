@@ -16,6 +16,7 @@
 
 * [6EK0](http://www.rcsb.org/structure/6EK0) - Human Cryo-EM of 80S Assembly w/ rRNA Modifications
 * [6OLE](http://www.rcsb.org/structure/6OLE) - Human ribosome nascent chain complex (CDH1-RNC) stalled by a drug-like molecule with AP and PE tRNAs
+* [Annotated PyMol Sessions](https://bangroup.ethz.ch/research/nomenclature-of-ribosomal-proteins.html) - Non-human annotated pymol scripts/sessions to load ribosome assemblies
 
 ### Additional Links
 
