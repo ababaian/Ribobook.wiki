@@ -14,7 +14,6 @@ In humans the SSU is made up of 18S and 34 proteins.
 * [[RPS6|rp/RPS6]]
 * [[RPS7|rp/RPS7]]
 * [[RPS8|rp/RPS8]]
-* [[RPS9|rp/RPS9]]
 * [[RPS10|rp/RPS10]]
 * [[RPS11|rp/RPS11]]
 * [[RPS12|rp/RPS12]]
@@ -37,4 +36,5 @@ In humans the SSU is made up of 18S and 34 proteins.
 * [[RPS28|rp/RPS28]]
 * [[RPS29|rp/RPS29]]
 * [[RPS30|rp/RPS30]]
+* [[FAU|rp/FAU]]
 * [[RACK1|rp/RACK1]]
